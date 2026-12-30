@@ -18,7 +18,7 @@ def notaForaDoLimite?(nota)
 end
 
 puts "Seja bem-vindo ao Processador de Notas"
-puts "Me diga qual arquivo está com as notas do seus alunos"
+puts "Me diga qual arquivo está com as notas do seus alunos:"
 arquivo_notas = gets.chomp
 
 if not File.exist?(arquivo_notas)
